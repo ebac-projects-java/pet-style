@@ -6,12 +6,6 @@ O projeto foi desenvolvido aplicando conceitos de responsividade, componentes re
 
 ---
 
-## 📸 Demonstração
-
-> Adicione aqui um print da página inicial após subir o projeto para o GitHub.
-
----
-
 ## 🚀 Funcionalidades
 
 - Header responsivo com menu mobile
